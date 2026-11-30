@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env
+*.db
+*.sqlite
+*.sqlite3
+*-wal
+*-shm
+data/*.json
+data/*.jsonl
+coverage/
+.DS_Store
+.pnpm-store/

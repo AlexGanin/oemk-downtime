@@ -1,0 +1,46 @@
+{
+  "name": "oemk-downtime",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.7.0",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "dev": "tsx scripts/dev.ts",
+    "dev:api": "tsx watch apps/api/src/main.ts",
+    "dev:web": "pnpm --filter @oemk/web dev",
+    "dev:simulator": "tsx apps/simulator/src/main.ts",
+    "db:migrate": "tsx apps/api/src/db-cli.ts migrate",
+    "db:seed": "tsx apps/api/src/db-cli.ts seed",
+    "build": "pnpm typecheck && pnpm --filter @oemk/web build && tsc -p tsconfig.server.json && node scripts/copy-migrations.mjs",
+    "start": "node dist/apps/api/src/main.js",
+    "typecheck": "tsc --noEmit && pnpm --filter @oemk/web typecheck",
+    "test": "vitest run",
+    "history:generate": "tsx apps/simulator/src/history.ts",
+    "test:acceptance": "tsx scripts/acceptance.ts",
+    "benchmark": "tsx scripts/benchmark.ts",
+    "start:simulator": "node dist/apps/simulator/src/main.js"
+  },
+  "dependencies": {
+    "@nestjs/common": "^11.1.0",
+    "@nestjs/core": "^11.1.0",
+    "@nestjs/platform-express": "^11.1.0",
+    "@nestjs/platform-socket.io": "^11.1.0",
+    "@nestjs/websockets": "^11.1.0",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2",
+    "socket.io": "^4.8.1",
+    "socket.io-client": "^4.8.1",
+    "zod": "^3.24.2",
+    "dotenv": "^16.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/express": "^5.0.0",
+    "typescript": "^5.8.3",
+    "tsx": "^4.19.4",
+    "vitest": "^3.1.3"
+  }
+}

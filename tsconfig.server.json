@@ -1,0 +1,1 @@
+{"extends":"./tsconfig.json","compilerOptions":{"noEmit":false,"allowImportingTsExtensions":false,"outDir":"dist","rootDir":".","rewriteRelativeImportExtensions":true},"include":["apps/api/src/**/*.ts","apps/simulator/src/**/*.ts","packages/**/*.ts"],"exclude":["**/*.test.ts"]}

@@ -1,0 +1,1 @@
+export const settings={baseTime:Date.parse('2026-11-30T05:00:00.000Z'),confirmStopMs:3000,confirmRecoveryMs:2000,expectedGapMs:8000,shiftHours:12,shiftStartMoscowHour:8,maxPacket:1000,maxQueue:64,maxHistoryPage:5000,diagnosticPoints:186,historyDefaultSeconds:120,workerMaxRows:750000} as const;

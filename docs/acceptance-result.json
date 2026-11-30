@@ -1,0 +1,17 @@
+{
+  "checkedAt": "2026-11-30T17:16:34.320Z",
+  "passed": true,
+  "scenario": "degradation",
+  "warning": true,
+  "stopped": true,
+  "routeMs": 48000,
+  "equipmentMs": 543000,
+  "incident": {
+    "start": 1796014820000,
+    "readyAt": 1796014865000,
+    "resumeAt": 1796014868000
+  },
+  "approvedBy": "Сергей Морозов",
+  "websocketSnapshots": 2,
+  "historyRows": 3080
+}
